@@ -1,0 +1,81 @@
+{
+  "claim_date": "2026-12-22",
+  "classifications": [
+    {
+      "match_url_contains": "jerryj6/book-ramsey-schur",
+      "relation": "RELATED_BUT_DIFFERENT",
+      "rationale": "Human-confirmed neighbouring work: Ahmed-Schaal families (4,4),(4,5),(4,6),(5,5); does not claim (4,8), (5,6), (4,9) or (5,7)."
+    },
+    {
+      "match_url_contains": "mjbommar/axeyum",
+      "relation": "RELATED_BUT_DIFFERENT",
+      "rationale": "Human-confirmed neighbouring finite Schur values (2026-08-14 commit); no infinite families (4,8)/(5,6)/(4,9)/(5,7)."
+    },
+    {
+      "match_url_contains": "mathdiscoveries/stable-schur",
+      "relation": "RELATED_BUT_DIFFERENT",
+      "rationale": "Human-confirmed neighbouring family S(3;4,7,u)=20u-1, provisional; does not claim the four families here."
+    }
+  ],
+  "id": "demo-schur",
+  "identifiers": [
+    "Ahmed-Schaal"
+  ],
+  "own_repos": [
+    "trentmeta/schur-families-4-8-5-6",
+    "trentmeta/schur-family-4-9",
+    "trentmeta/schur-family-5-7"
+  ],
+  "primary_repos": [
+    "jerryj6/book-ramsey-schur",
+    "mjbommar/axeyum",
+    "mathdiscoveries/stable-schur"
+  ],
+  "queries": {
+    "arxiv": [
+      "Ahmed Schaal Schur"
+    ],
+    "crossref": [
+      "Ahmed Schaal Schur"
+    ],
+    "github_commits": [
+      "Ahmed Schaal Schur",
+      "\"23u-1\"",
+      "\"26u-1\"",
+      "\"27u-1\""
+    ],
+    "github_repositories": [
+      "Ahmed Schaal Schur",
+      "\"23u-1\" schur",
+      "\"26u-1\" schur",
+      "\"27u-1\" schur"
+    ],
+    "gitlab_projects": [
+      "Ahmed Schaal Schur"
+    ],
+    "oeis": [
+      "Ahmed Schaal Schur"
+    ],
+    "zenodo": [
+      "Ahmed Schaal Schur"
+    ]
+  },
+  "scope_caveats": [
+    "four families only; the general Ahmed-Schaal conjecture is not proved",
+    "priority uncertain; do not say first"
+  ],
+  "statement": "S(3;4,8,u)=23u-1 (u>=8), S(3;5,6,u)=23u-1 (u>=6), S(3;4,9,u)=26u-1 (u>=9), S(3;5,7,u)=27u-1 (u>=7)",
+  "synonyms": [
+    "off-diagonal Schur numbers",
+    "generalized Schur numbers"
+  ],
+  "terms": [
+    "Ahmed Schaal Schur"
+  ],
+  "title": "Ahmed-Schaal Schur families (4,8), (5,6), (4,9), (5,7)",
+  "values": [
+    "23u-1",
+    "26u-1",
+    "27u-1"
+  ]
+}

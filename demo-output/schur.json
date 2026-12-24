@@ -1,0 +1,1552 @@
+{
+  "tool": "gate",
+  "version": "0.1.0",
+  "searched_at_utc": "2026-12-24T21:18:06.564673+00:00",
+  "claim": {
+    "id": "demo-schur",
+    "title": "Ahmed-Schaal Schur families (4,8), (5,6), (4,9), (5,7)",
+    "statement": "S(3;4,8,u)=23u-1 (u>=8), S(3;5,6,u)=23u-1 (u>=6), S(3;4,9,u)=26u-1 (u>=9), S(3;5,7,u)=27u-1 (u>=7)",
+    "claim_date": "2026-12-22",
+    "identifiers": [
+      "Ahmed-Schaal"
+    ],
+    "values": [
+      "23u-1",
+      "26u-1",
+      "27u-1"
+    ],
+    "terms": [
+      "Ahmed Schaal Schur"
+    ],
+    "synonyms": [
+      "off-diagonal Schur numbers",
+      "generalized Schur numbers"
+    ],
+    "own_repos": [
+      "trentmeta/schur-families-4-8-5-6",
+      "trentmeta/schur-family-4-9",
+      "trentmeta/schur-family-5-7"
+    ],
+    "primary_repos": [
+      "jerryj6/book-ramsey-schur",
+      "mjbommar/axeyum",
+      "mathdiscoveries/stable-schur"
+    ],
+    "headline": "",
+    "source_repo": "",
+    "headline_confirmed_overstated": false,
+    "checker": {},
+    "classifications": [
+      {
+        "match_url_contains": "jerryj6/book-ramsey-schur",
+        "relation": "RELATED_BUT_DIFFERENT",
+        "rationale": "Human-confirmed neighbouring work: Ahmed-Schaal families (4,4),(4,5),(4,6),(5,5); does not claim (4,8), (5,6), (4,9) or (5,7)."
+      },
+      {
+        "match_url_contains": "mjbommar/axeyum",
+        "relation": "RELATED_BUT_DIFFERENT",
+        "rationale": "Human-confirmed neighbouring finite Schur values (2026-08-14 commit); no infinite families (4,8)/(5,6)/(4,9)/(5,7)."
+      },
+      {
+        "match_url_contains": "mathdiscoveries/stable-schur",
+        "relation": "RELATED_BUT_DIFFERENT",
+        "rationale": "Human-confirmed neighbouring family S(3;4,7,u)=20u-1, provisional; does not claim the four families here."
+      }
+    ],
+    "queries": {
+      "arxiv": [
+        "Ahmed Schaal Schur"
+      ],
+      "crossref": [
+        "Ahmed Schaal Schur"
+      ],
+      "github_commits": [
+        "Ahmed Schaal Schur",
+        "\"23u-1\"",
+        "\"26u-1\"",
+        "\"27u-1\""
+      ],
+      "github_repositories": [
+        "Ahmed Schaal Schur",
+        "\"23u-1\" schur",
+        "\"26u-1\" schur",
+        "\"27u-1\" schur"
+      ],
+      "gitlab_projects": [
+        "Ahmed Schaal Schur"
+      ],
+      "oeis": [
+        "Ahmed Schaal Schur"
+      ],
+      "zenodo": [
+        "Ahmed Schaal Schur"
+      ]
+    },
+    "scope_caveats": [
+      "four families only; the general Ahmed-Schaal conjecture is not proved",
+      "priority uncertain; do not say first"
+    ]
+  },
+  "axes": {
+    "prior_art": {
+      "axis": "NO_PRIOR_CLAIM_FOUND_PRIORITY_UNCERTAIN",
+      "detail": "no prior claim was found in the sources searched; priority remains uncertain"
+    },
+    "checker": {
+      "axis": "CHECKER_NOT_RUN",
+      "detail": "no checker command provided"
+    },
+    "headline": {
+      "axis": "HEADLINE_NOT_CHECKED",
+      "detail": "no headline/source repo provided"
+    }
+  },
+  "sources": [
+    {
+      "name": "github_repositories",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "Ahmed Schaal Schur",
+        "\"23u-1\" schur",
+        "\"26u-1\" schur",
+        "\"27u-1\" schur"
+      ],
+      "total_count": 7,
+      "inspected": 4,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": "repository names/descriptions only; README contents not indexed here"
+    },
+    {
+      "name": "github_commits",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "Ahmed Schaal Schur",
+        "\"23u-1\"",
+        "\"26u-1\"",
+        "\"27u-1\""
+      ],
+      "total_count": 70,
+      "inspected": 67,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": "commit messages only; commit diffs are NOT searched by this API"
+    },
+    {
+      "name": "github_code",
+      "required": false,
+      "status": "not_run",
+      "queries": [],
+      "total_count": null,
+      "inspected": 0,
+      "incomplete": false,
+      "http_status": null,
+      "auth_mode": "none",
+      "error": "",
+      "note": "requires authentication; not run in this mode"
+    },
+    {
+      "name": "gitlab_projects",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "Ahmed Schaal Schur"
+      ],
+      "total_count": null,
+      "inspected": 0,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": "gitlab.com only; other GitLab instances not searched"
+    },
+    {
+      "name": "oeis",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "Ahmed Schaal Schur"
+      ],
+      "total_count": null,
+      "inspected": 0,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": "OEIS can be stale; absence here is not evidence a value is open"
+    },
+    {
+      "name": "arxiv",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "Ahmed Schaal Schur"
+      ],
+      "total_count": null,
+      "inspected": 0,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": "title/abstract/metadata search, not full text"
+    },
+    {
+      "name": "zenodo",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "Ahmed Schaal Schur"
+      ],
+      "total_count": null,
+      "inspected": 10,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": ""
+    },
+    {
+      "name": "crossref",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "Ahmed Schaal Schur"
+      ],
+      "total_count": null,
+      "inspected": 10,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": "published-paper metadata; relevance ranking is loose, hits are candidates"
+    },
+    {
+      "name": "primary_repo_readmes",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "jerryj6/book-ramsey-schur",
+        "mjbommar/axeyum",
+        "mathdiscoveries/stable-schur"
+      ],
+      "total_count": null,
+      "inspected": 3,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": ""
+    }
+  ],
+  "hits": [
+    {
+      "source": "github_repositories",
+      "title": "trentmeta/schur-family-4-9",
+      "url": "https://github.com/trentmeta/schur-family-4-9",
+      "date": "2026-12-23T15:20:25Z",
+      "date_type": "repository created",
+      "snippet": "Ahmed\u2013Schaal Schur family (4,9): S(3;4,9,u)=26u\u22121 (u\u22659), with SAT certificates and reproduction code. Prepared with AI assistance.",
+      "matched": [
+        "value:26u-1"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_repositories",
+      "title": "trentmeta/schur-family-5-7",
+      "url": "https://github.com/trentmeta/schur-family-5-7",
+      "date": "2026-12-23T15:25:27Z",
+      "date_type": "repository created",
+      "snippet": "Ahmed\u2013Schaal Schur family (5,7): S(3;5,7,u)=27u\u22121 (u\u22657), with SAT certificates and reproduction code. Prepared with AI assistance.",
+      "matched": [
+        "value:27u-1"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_repositories",
+      "title": "jerryj6/book-ramsey-schur",
+      "url": "https://github.com/jerryj6/book-ramsey-schur",
+      "date": "2026-10-20T21:45:04Z",
+      "date_type": "repository created",
+      "snippet": "Computer-assisted proofs of R(B4,B7)=22, R(B4,B9)=27, and the Ahmed\u2013Schaal Conjecture \u2014 Lean 4 formalizations + externally verifiable SAT certificates (50GB on Zenodo)",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": "RELATED_BUT_DIFFERENT",
+      "relation_rationale": "Human-confirmed neighbouring work: Ahmed-Schaal families (4,4),(4,5),(4,6),(5,5); does not claim (4,8), (5,6), (4,9) or (5,7).",
+      "excluded": ""
+    },
+    {
+      "source": "github_repositories",
+      "title": "trentmeta/schur-families-4-8-5-6",
+      "url": "https://github.com/trentmeta/schur-families-4-8-5-6",
+      "date": "2026-12-22T22:51:52Z",
+      "date_type": "repository created",
+      "snippet": "Ahmed\u2013Schaal Schur families (4,8) and (5,6): S(3;4,8,u)=23u\u22121 (u\u22658) and S(3;5,6,u)=23u\u22121 (u\u22656), with SAT certificates and reproduction code. Prepared with AI assistance.",
+      "matched": [
+        "value:23u-1"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-family-5-7: Add Ahmed-Schaal Schur family (5,7) exact value with certificates",
+      "url": "https://github.com/trentmeta/schur-family-5-7/commit/da96606a88936b86ac28ea5c5b5ccde9abdbf881",
+      "date": "2026-12-23T09:29:12.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur family (5,7) exact value with certificates",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-family-5-7: Add Ahmed-Schaal Schur family (5,7) exact value with certificates",
+      "url": "https://github.com/trentmeta/schur-family-5-7/commit/82cbc2887bfcef84cfa476e1dc9a6df78cc57c41",
+      "date": "2026-12-23T09:28:53.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur family (5,7) exact value with certificates",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-family-5-7: Add Ahmed-Schaal Schur family (5,7) exact value with certificates",
+      "url": "https://github.com/trentmeta/schur-family-5-7/commit/cef947f2bbf4c15fe30eb0aa56f3d80c7e205ef6",
+      "date": "2026-12-23T09:28:35.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur family (5,7) exact value with certificates",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-family-5-7: Add Ahmed-Schaal Schur family (5,7) exact value with certificates",
+      "url": "https://github.com/trentmeta/schur-family-5-7/commit/3afa0b4d3e085cbb158b546a552bdb31ac7e86b7",
+      "date": "2026-12-23T09:28:07.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur family (5,7) exact value with certificates",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-family-5-7: Add Ahmed-Schaal Schur family (5,7) exact value with certificates",
+      "url": "https://github.com/trentmeta/schur-family-5-7/commit/0d3708239620cd3988883c6067acb64fbcc6c40a",
+      "date": "2026-12-23T09:27:24.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur family (5,7) exact value with certificates",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-family-5-7: Add Ahmed-Schaal Schur family (5,7) exact value with certificates",
+      "url": "https://github.com/trentmeta/schur-family-5-7/commit/66518d68bd3dfe1c0bf5df904b953eb37dcde18d",
+      "date": "2026-12-23T09:26:41.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur family (5,7) exact value with certificates",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-family-4-9: Add Ahmed-Schaal Schur family (4,9) exact value with certificates",
+      "url": "https://github.com/trentmeta/schur-family-4-9/commit/3c902daaf9d9163712f9fa3fb3fb679f47d17f00",
+      "date": "2026-12-23T09:24:10.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur family (4,9) exact value with certificates",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-family-4-9: Add Ahmed-Schaal Schur family (4,9) exact value with certificates",
+      "url": "https://github.com/trentmeta/schur-family-4-9/commit/69d0698193f73360fde5534cf02fb39a0e02fa8e",
+      "date": "2026-12-23T09:23:42.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur family (4,9) exact value with certificates",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-family-4-9: Add Ahmed-Schaal Schur family (4,9) exact value with certificates",
+      "url": "https://github.com/trentmeta/schur-family-4-9/commit/690cb83d7764fe9da501196931a6372c71e16e1c",
+      "date": "2026-12-23T09:23:19.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur family (4,9) exact value with certificates",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-family-4-9: Add Ahmed-Schaal Schur family (4,9) exact value with certificates",
+      "url": "https://github.com/trentmeta/schur-family-4-9/commit/84871aba7a0031f61267483192de75a2fc2add30",
+      "date": "2026-12-23T09:22:57.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur family (4,9) exact value with certificates",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-family-4-9: Add Ahmed-Schaal Schur family (4,9) exact value with certificates",
+      "url": "https://github.com/trentmeta/schur-family-4-9/commit/8fa3e45a29c3ce4d30ea3915d85d352438bac504",
+      "date": "2026-12-23T09:22:31.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur family (4,9) exact value with certificates",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-family-4-9: Add Ahmed-Schaal Schur family (4,9) exact value with certificates",
+      "url": "https://github.com/trentmeta/schur-family-4-9/commit/7a8cea406c9f050dddef83580ff0e8848a98cb52",
+      "date": "2026-12-23T09:21:47.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur family (4,9) exact value with certificates",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-families-4-8-5-6: Add Ahmed-Schaal Schur families (4,8) and (5,6) exact values with certificates",
+      "url": "https://github.com/trentmeta/schur-families-4-8-5-6/commit/1b271bfae3b8e8b05b4eadbd5f10fb68a576aaaa",
+      "date": "2026-12-22T17:11:28.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur families (4,8) and (5,6) exact values with certificates\n\nPrepared with AI assistance.",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-families-4-8-5-6: Add Ahmed-Schaal Schur families (4,8) and (5,6) exact values with certificates",
+      "url": "https://github.com/trentmeta/schur-families-4-8-5-6/commit/8f1c7dc3648a870f6ae7867e3cd275ba07a7df4e",
+      "date": "2026-12-22T16:55:55.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur families (4,8) and (5,6) exact values with certificates\n\nPrepared with AI assistance.",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-families-4-8-5-6: Add Ahmed-Schaal Schur families (4,8) and (5,6) exact values with certificates",
+      "url": "https://github.com/trentmeta/schur-families-4-8-5-6/commit/00d70e69a2ee5349cf5adf28b6b136fde5612143",
+      "date": "2026-12-22T16:55:28.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur families (4,8) and (5,6) exact values with certificates\n\nPrepared with AI assistance.",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-families-4-8-5-6: Add Ahmed-Schaal Schur families (4,8) and (5,6) exact values with certificates",
+      "url": "https://github.com/trentmeta/schur-families-4-8-5-6/commit/47ab7b5e6868616f0cee372592637d3ec360c4ea",
+      "date": "2026-12-22T16:54:57.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur families (4,8) and (5,6) exact values with certificates\n\nPrepared with AI assistance.",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-families-4-8-5-6: Add Ahmed-Schaal Schur families (4,8) and (5,6) exact values with certificates",
+      "url": "https://github.com/trentmeta/schur-families-4-8-5-6/commit/6841af7bb87c08068ea32048fce5fc7a13de3521",
+      "date": "2026-12-22T16:54:18.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur families (4,8) and (5,6) exact values with certificates\n\nPrepared with AI assistance.",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/schur-families-4-8-5-6: Add Ahmed-Schaal Schur families (4,8) and (5,6) exact values with certificates",
+      "url": "https://github.com/trentmeta/schur-families-4-8-5-6/commit/bed7f8d3cb831e53c1bbad81eade4473a7ef03b5",
+      "date": "2026-12-22T16:53:36.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Ahmed-Schaal Schur families (4,8) and (5,6) exact values with certificates\n\nPrepared with AI assistance.",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "farev/Matematica: Merge Generalized Schur numbers session (claude/kind-bohr-1n3ius)",
+      "url": "https://github.com/farev/Matematica/commit/821b567d0a9620e2a4558e036749fac89409b0a4",
+      "date": "2026-08-07T15:41:45.000-07:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Merge Generalized Schur numbers session (claude/kind-bohr-1n3ius)\n\nEleven new certified S(3;s,t,u) values, four confirming open instances\nof Ahmed-Schaal Conjecture 2.1, seven in the formula-less s=3 family;\nnew Conjecture A predicted u=10,11 before computation.\n\nCo-Authored-By: Claude Sonnet 5 <nor",
+      "matched": [
+        "identifier:Ahmed-Schaal",
+        "term:generalized Schur numbers"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "farev/Matematica: Generalized Schur: extremal-coloring enumeration, 10/10 count matches vs paper",
+      "url": "https://github.com/farev/Matematica/commit/fdfbc5dd701af35e3fe6a7f1054f31ff0188fa99",
+      "date": "2026-08-07T19:12:59.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Generalized Schur: extremal-coloring enumeration, 10/10 count matches vs paper\n\n--enum mode (exactly-one encoding + model enumeration) reproduces every\nenumeration count in Ahmed-Schaal Theorems 2.1-2.10: 18, 54, 162, 846, 8,\n1, 112, 96, 3584, 9488. Extremal witnesses for all published (3,t,u)\nvalue",
+      "matched": [
+        "identifier:Ahmed-Schaal"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "farev/Matematica: Generalized Schur: certified SAT pipeline, published-value table from primary source",
+      "url": "https://github.com/farev/Matematica/commit/c97a8c482368bba62a327fac362fe51f05b96acd",
+      "date": "2026-08-07T12:03:20.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Generalized Schur: certified SAT pipeline, published-value table from primary source\n\nEncoder for off-diagonal generalized Schur numbers S(k;t_0..t_{k-1})\n(per-color equations L(t_i), deduped support-set clauses, cross-validated\nagainst brute-force enumeration), independent bitset witness verifier,\n",
+      "matched": [
+        "term:generalized Schur numbers"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "RyGuy108/conjecture-lab: generalized_schur_four_colour: new problem, S(4;3,3,4,4) = 101 and S(4;3,4,4,4) = 135 by SAT, new lower bounds for (3,3,",
+      "url": "https://github.com/RyGuy108/conjecture-lab/commit/d1d8b755d439325cbe135841e23d14b8064dd334",
+      "date": "2026-12-17T07:17:37.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "generalized_schur_four_colour: new problem, S(4;3,3,4,4) = 101 and S(4;3,4,4,4) = 135 by SAT, new lower bounds for (3,3,3,6), (3,3,4,5)\n\nGood colourings checked by verify.py: S(4;3,3,3,6) >= 137, S(4;3,3,4,4) >= 101,\nS(4;3,3,4,5) >= 143, S(4;3,4,4,4) >= 135. UNSAT at 101 and 135 with LRAT proofs che",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "mjbommar/axeyum: claims: sixteen off-diagonal Schur values -- eleven new, five reproducing an April 2026 table",
+      "url": "https://github.com/mjbommar/axeyum/commit/a0c247a382b0ba24879150902187a636694467e6",
+      "date": "2026-08-13T21:05:11.000-04:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "claims: sixteen off-diagonal Schur values -- eleven new, five reproducing an April 2026 table\n\nExtends the family from eight claims to sixteen and, more importantly,\ncorrects the novelty classification. arXiv:2604.11030 (Song and Mao, 13\nApril 2026) has a Section 5 / Table 3 of their own exhaustive ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": "RELATED_BUT_DIFFERENT",
+      "relation_rationale": "Human-confirmed neighbouring finite Schur values (2026-08-14 commit); no infinite families (4,8)/(5,6)/(4,9)/(5,7).",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "mjbommar/axeyum: feat(search): off-diagonal generalized Schur numbers S(r; k_1..k_r)",
+      "url": "https://github.com/mjbommar/axeyum/commit/c0403d000a4837a260e0b130de6e714efc683beb",
+      "date": "2026-08-13T20:30:02.000-04:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "feat(search): off-diagonal generalized Schur numbers S(r; k_1..k_r)\n\nAdds the first colour-DEPENDENT instance family: colour c forbids\nmonochromatic solutions of L(k_c): x_1 + ... + x_{k_c - 1} = x_{k_c}.\nThis is what the Ahmed-Schaal conjecture\nS(3;s,t,u) = s*t*u - t*u - u - 1 (4 <= s <= t <= u, op",
+      "matched": [
+        "identifier:Ahmed-Schaal",
+        "term:generalized Schur numbers"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": "RELATED_BUT_DIFFERENT",
+      "relation_rationale": "Human-confirmed neighbouring finite Schur values (2026-08-14 commit); no infinite families (4,8)/(5,6)/(4,9)/(5,7).",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "mjbommar/axeyum: claims: eight NEW generalized off-diagonal Schur numbers, and a checker that understands them",
+      "url": "https://github.com/mjbommar/axeyum/commit/9044d35d5ed4bbb9f278d9f7a4be85db92beab39",
+      "date": "2026-08-13T20:42:38.000-04:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "claims: eight NEW generalized off-diagonal Schur numbers, and a checker that understands them\n\nS(3;s,t,u) is the least N such that every 3-colouring of [1,N] has\nx_1+...+x_{s-1}=x_s monochromatic in colour 1, or the L(t) equation in\ncolour 2, or L(u) in colour 3. Ahmed and Schaal conjectured\nS = s*t",
+      "matched": [
+        "term:off-diagonal Schur numbers"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": "RELATED_BUT_DIFFERENT",
+      "relation_rationale": "Human-confirmed neighbouring finite Schur values (2026-08-14 commit); no infinite families (4,8)/(5,6)/(4,9)/(5,7).",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "ruyisdk/riscv-gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/ruyisdk/riscv-gcc/commit/63e144c9b6902d3e7694f206a49a8745ec0728cf",
+      "date": "2026-07-23T08:21:37.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "fluffy-linux/gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/fluffy-linux/gcc/commit/63e144c9b6902d3e7694f206a49a8745ec0728cf",
+      "date": "2026-07-23T08:21:37.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "jakitliang/gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/jakitliang/gcc/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "ps2build/gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/ps2build/gcc/commit/a3b110420ad422270974f2d42a019c88d389669e",
+      "date": "2026-07-31T08:11:46.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "rodgert/gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/rodgert/gcc/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "andrastantos/brew-gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/andrastantos/brew-gcc/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "andrastantos/tdm-gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/andrastantos/tdm-gcc/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "fpetrot/riscv-gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/fpetrot/riscv-gcc/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "cygapiss/gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/cygapiss/gcc/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "iains/gcc-darwin-arm64: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/iains/gcc-darwin-arm64/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "MIPS/gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/MIPS/gcc/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "eebssk1/m_gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/eebssk1/m_gcc/commit/63e144c9b6902d3e7694f206a49a8745ec0728cf",
+      "date": "2026-07-23T08:21:37.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "systems-vault/gnu-gcc-mirror: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/systems-vault/gnu-gcc-mirror/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "Openchip-Software/riscv-ime-gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/Openchip-Software/riscv-ime-gcc/commit/63e144c9b6902d3e7694f206a49a8745ec0728cf",
+      "date": "2026-07-23T08:21:37.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "Ada-Rapporteur-Group/gcc-mirror: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/Ada-Rapporteur-Group/gcc-mirror/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "iains/gcc-cxx-coroutines: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/iains/gcc-cxx-coroutines/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "Ingramz/gcc-m32c: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/Ingramz/gcc-m32c/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "kenrou60/gcc-rl78: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/kenrou60/gcc-rl78/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "gcc-mirror/gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/gcc-mirror/gcc/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "D-Programming-GDC/gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/D-Programming-GDC/gcc/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "Masmiseim36/gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/Masmiseim36/gcc/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "notadragon/gnu_gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/notadragon/gnu_gcc/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "gnutools/gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/gnutools/gcc/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "AirCraft009/Icarus-cc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/AirCraft009/Icarus-cc/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "aboutrv-com/gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/aboutrv-com/gcc/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "Rust-GCC/gccrs: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/Rust-GCC/gccrs/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "daniel-petrovic/gcc-contrib: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/daniel-petrovic/gcc-contrib/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "aparticipantinit/clone-gcc16.2: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/aparticipantinit/clone-gcc16.2/commit/57a09e2f362ab8a8be84250fd4266b333a74b977",
+      "date": "2026-07-20T07:03:31.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "Prunt3D/gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/Prunt3D/gcc/commit/63e144c9b6902d3e7694f206a49a8745ec0728cf",
+      "date": "2026-07-23T08:21:37.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "foss-for-mips-arc-processors/gcc: libstdc++: Fix condition for stopping lazy zone expansion [PR116110]",
+      "url": "https://github.com/foss-for-mips-arc-processors/gcc/commit/63e144c9b6902d3e7694f206a49a8745ec0728cf",
+      "date": "2026-07-23T08:21:37.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "libstdc++: Fix condition for stopping lazy zone expansion [PR116110]\n\nAt indicated by the pre-existing comment, the lazy zone expansion can be\nonly resumed from STD (save == 0) zone. However, the current condition\nfor stopping on DST (save != 0) doesn't ensure that, as some rule specify\ntransitions ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "NFX749/homework: lab 4 Arhitectyra PK (Gavrilenko Semen PZ-23u-1)",
+      "url": "https://github.com/NFX749/homework/commit/63ca047713ce7ad0ad2a8c6f5b4b7daeeeb8cb6c",
+      "date": "2024-05-03T13:45:30.000+03:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "lab 4 Arhitectyra PK (Gavrilenko Semen PZ-23u-1)",
+      "matched": [
+        "value:23u-1"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "OpenTokenRegistry/otr.cash: add EMRDAO-23U (#1)",
+      "url": "https://github.com/OpenTokenRegistry/otr.cash/commit/2e96b383d88af897b9347c2e2073847389c0d776",
+      "date": "2023-05-26T15:56:21.000-04:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "add EMRDAO-23U (#1)",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "TribeWarez/Angels-95: fix: resolve STAGE-2-FIX markers, small-bush scales, bb_wall_13 path; wire worldcheck into CI",
+      "url": "https://github.com/TribeWarez/Angels-95/commit/50287227bf76d392478eb5df03d808c124228a80",
+      "date": "2026-10-01T05:13:56.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "fix: resolve STAGE-2-FIX markers, small-bush scales, bb_wall_13 path; wire worldcheck into CI\n\nWorld-file fixes (verified by tools/worldcheck after each step):\n\n  * World_endless_snow - all 8 # STAGE-2-FIX: marker blocks removed.\n    Exact building AABBs (Building_A 12x6x12 at authoring x=-269..-257",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "NFX749/homework: Merge branch 'master' into 'main'",
+      "url": "https://github.com/NFX749/homework/commit/f0e796cfe52e9944c848f223b2436cbd5ca96cd4",
+      "date": "2023-09-25T16:52:20.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Merge branch 'master' into 'main'\n\nAdd README.md\n\nSee merge request dnu.fpm/cross-platform-programming-2023-2024/pzu/pz-23u-1/Gavrilenko/homework!1",
+      "matched": [
+        "value:23u-1"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "digiscalability/portfolio-island: Grow the world to R=75 and separate the two unit systems",
+      "url": "https://github.com/digiscalability/portfolio-island/commit/45749b7a4568fc28e08a45d5f0bd7761d8485bdb",
+      "date": "2026-08-10T13:28:08.000+10:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Grow the world to R=75 and separate the two unit systems\n\nThe radius was declared at a call site (`new Island(50)` in GameScene), so\nnothing else could read it and everything that needed it kept a copy. This\nmoves it to WorldScale.ts and converts ~96 constants that were absolute\ndistances hand-tuned",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "Dark417/1voyager: Add 2080, 416, 2270 with practice-log entries",
+      "url": "https://github.com/Dark417/1voyager/commit/f7bae072b448835e21aa936d16a5d7a09347cae2",
+      "date": "2026-09-20T16:25:18.000-05:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add 2080, 416, 2270 with practice-log entries\n\n- 26U/1.ds-design.md + 1.ds-design-java.md: 2080 Range Frequency Query\n- 26U/1.dp.md: 416 Partition Equal Subset Sum, 1D rolling row + 2D table\n- 26U/2.prefixsum.md: 2270 Number of Ways to Split Array\n- 26U/0.26u-log.md: Sep 15 entries plus Sep rows in ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "Dark417/1voyager: Add Java refresher: NeetCode 150, OOP design, and DS design in Java",
+      "url": "https://github.com/Dark417/1voyager/commit/e963f8c4b8cb2d7f070ce2f0c1003878b56c1690",
+      "date": "2026-08-18T23:40:29.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Java refresher: NeetCode 150, OOP design, and DS design in Java\n\nThree new topic files under 26U/ for refreshing Java before interviews.\n\n26U/0.nc150-java.md\n- Section 1: Java coding-interview syntax toolkit (primitives and overflow,\n  chars, strings and slicing, arrays, loops, List/Map/Set, Arr",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "iekcorbar/iekcorbar: Krampus visueel groter (eigenaar: 'eerst krampus visueel groter... verschil tussen grootte in model en visueel in game?'",
+      "url": "https://github.com/iekcorbar/iekcorbar/commit/9848a3b774eb3ad7dc3dcb4d54911c6d1c019ab9",
+      "date": "2026-11-19T10:55:08.000+01:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Krampus visueel groter (eigenaar: 'eerst krampus visueel groter... verschil tussen grootte in model en visueel in game?'): inzicht gemeten - de display-transform in de model-json geldt alleen voor icons/hand, ItemDisplay-entities renderen puur units/16 x type.scale (kerstboom 31u*1,5=2,91 blk \u2713 klop",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "Dark417/1voyager: Add Java synchronization section to the data structure design file",
+      "url": "https://github.com/Dark417/1voyager/commit/eb8f19bfff2a676990fd3b2a6318355ebe4c6974",
+      "date": "2026-08-18T23:57:42.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add Java synchronization section to the data structure design file\n\nNew `## Synchronization` section in 26U/1.ds-design-java.md, covering the\nIDE-based OA and machine-coding round where a structure has to be made safe\nunder concurrency.\n\nToolkit first: a primitive-selection table (synchronized, Reen",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "agent-maestro/machlib: docs: older pages quote the grounded theorems' pre-09-14 form (R1)",
+      "url": "https://github.com/agent-maestro/machlib/commit/6dfeebdcd521f9706fdba5ddbf1026faa637a494",
+      "date": "2026-10-14T15:01:29.000-07:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "docs: older pages quote the grounded theorems' pre-09-14 form (R1)\n\nThe owner's ruling R1 (2026-10-14) accepts the restatement of the 27\nCertcom \"grounded\" headline theorems and asks that public text quoting\nthem in their stronger, pre-2026-09-14 form be corrected. what_is_proven.md,\nCLAUDE.md, clai",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "Lyoma-Is/JsReact: react_27u_1",
+      "url": "https://github.com/Lyoma-Is/JsReact/commit/813afddb177bfba95916a28a70a461095d80184e",
+      "date": "2023-08-31T09:46:08.000+03:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "react_27u_1",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "SymoHTL/Kurz: End the C# compiler on a continue by a label, and answer the rounds of 925, 926 and 927 (#932)",
+      "url": "https://github.com/SymoHTL/Kurz/commit/da926fca97daf7ad214ab4c75641fbb56e91a236",
+      "date": "2026-12-24T15:49:27.000+01:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "End the C# compiler on a continue by a label, and answer the rounds of 925, 926 and 927 (#932)\n\n## What and why\n\nTwo defects of the C# compiler, and the findings of the rounds of pull requests 925, 926 and 927 (issues 39 and 19) in the compiler written in Kurz.\n\nThe C# compiler:\n\n- It never ended on",
+      "matched": [],
+      "suggested_relation": "LATER_THAN_CLAIM",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "Romeinse Schaal (High Res)",
+      "url": "https://zenodo.org/records/10216915",
+      "date": "2018-09-04",
+      "date_type": "Zenodo publication date",
+      "snippet": "* **Inventarisnummer:**\t36382\n* **Beschrijving:**\tVogelschaal; Eggers Typ 107 (Bronzebecken gerippt mit standring); schelpvormige schaal met een diameter van 42 cm en een hoogte van 10 cm, waarvan de wand opgebouwd is uit 33 ribbels. De wand wordt aan een kant van de schaal tot een hoogte van 17 cm ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "Romeinse Schaal (Low Res)",
+      "url": "https://zenodo.org/records/10324981",
+      "date": "2018-09-04",
+      "date_type": "Zenodo publication date",
+      "snippet": "* **Inventarisnummer:**\t36382\n* **Beschrijving:**\tVogelschaal; Eggers Typ 107 (Bronzebecken gerippt mit standring); schelpvormige schaal met een diameter van 42 cm en een hoogte van 10 cm, waarvan de wand opgebouwd is uit 33 ribbels. De wand wordt aan een kant van de schaal tot een hoogte van 17 cm ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "Rieppelophis Scanferla & Smith & Schaal 2016",
+      "url": "https://zenodo.org/records/5450925",
+      "date": "2016-01-31",
+      "date_type": "Zenodo publication date",
+      "snippet": " RIEPPELOPHIS ERMANNORUM  (SCHAAL &amp; BASZIO, 2004) COMB. NOV.      Holotype      SMF ME 1812, five trunk vertebrae.      Locality and horizon      Middle Messel Formation, Messel Pit near Darmstadt (Germany), middle Eocene (MP 11).      Diagnosis      A very small booid snake that can be distingu",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "Zur Aetiologie der Hautwarzen",
+      "url": "https://zenodo.org/records/2461495",
+      "date": "1896-12-01",
+      "date_type": "Zenodo publication date",
+      "snippet": "n/a",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "Beobachtungen des Cometen 1900 b",
+      "url": "https://zenodo.org/records/2186766",
+      "date": "1900-01-01",
+      "date_type": "Zenodo publication date",
+      "snippet": "n/a",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "Nakoming en niet-nakoming; een glijdende schaal",
+      "url": "https://zenodo.org/records/3392282",
+      "date": "1991-12-01",
+      "date_type": "Zenodo publication date",
+      "snippet": "Nakoming en niet-nakoming; een glijdende schaal",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "Open schaal uit de late ijzertijd",
+      "url": "https://zenodo.org/records/10382035",
+      "date": "2016-09-08",
+      "date_type": "Zenodo publication date",
+      "snippet": "Deze vrijwel complete pot werd gevonden tijdens de opgraving aan de Mierennest te Belsele (Sint-Niklaas) in 2015.\nTypologie: type 13 volgens van den Broeke. Open schaal of kom, met 'S' tot 'Z'-profiel.\nDatering: komt hoofdzakelijk voor tussen 400/375 v.C. en 275/250 v.C. met nog enkele uitlopers tot",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "Het kindergraf van Assenrade: Schaal",
+      "url": "https://zenodo.org/records/10337677",
+      "date": "2021-05-28",
+      "date_type": "Zenodo publication date",
+      "snippet": "4000 jaar geleden overleed er een jongen. Zijn graf is in 2014 teruggevonden door archeologen. Hij is begraven in Hattem en zijn ouders gaven hem een kostbare aardewerken klokbeker en een schaal mee in zijn graf. \n\nDeze schaal is een bijzonder grafgift. In Nederland zijn slechts twee vergelijkbare s",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "A Simple Method for the Determination of Vanadium in Ores and Metallurgical Products.",
+      "url": "https://zenodo.org/records/2207529",
+      "date": "1921-08-01",
+      "date_type": "Zenodo publication date",
+      "snippet": "n/a",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "\u00dcber hochschmelzende S\u00e4uren des Japanwachses, insbesondere \u00fcber Nonadecamethylen-dicarbons\u00e4ure",
+      "url": "https://zenodo.org/records/2162235",
+      "date": "1907-10-01",
+      "date_type": "Zenodo publication date",
+      "snippet": "n/a",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "On Generalized Schur Numbers",
+      "url": "https://doi.org/10.1080/10586458.2015.1070776",
+      "date": "2015-12-16",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [
+        "term:generalized Schur numbers"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "Off-Diagonal Generalized Schur Numbers",
+      "url": "https://doi.org/10.1006/aama.2000.0718",
+      "date": "2001-04",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [
+        "term:generalized Schur numbers"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "On a Variation of Schur Numbers",
+      "url": "https://doi.org/10.1007/s003730070020",
+      "date": "2000-06-01",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "STRICT SCHUR NUMBERS",
+      "url": "https://doi.org/10.1515/9783110298161.346",
+      "date": "2014-05-09",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "Segmentation of retinal layers from OCT scans",
+      "url": "https://doi.org/10.1016/b978-0-12-817438-8.00006-7",
+      "date": "2020",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "Retinal Layers OCT Scans 3-D Segmentation",
+      "url": "https://doi.org/10.1109/ist48021.2019.9010224",
+      "date": "2019-12",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "A note on the Schur and Phillips lemmas",
+      "url": "https://doi.org/10.1016/j.topol.2022.108229",
+      "date": "2022-10",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "75 Jahre Schuh Schaal",
+      "url": "https://doi.org/10.53458/bjb.v11i.9156",
+      "date": "2023-12-22",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "Exact Schur-Stability Regions and Computational Controller Selection for Delayed Scalar Discrete-Time Systems",
+      "url": "https://doi.org/10.3390/a19100823",
+      "date": "2026-09-24",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "Schaal, Solange",
+      "url": "https://doi.org/10.1093/benz/9780199773787.article.b00161938",
+      "date": "2011-10-31",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "primary_repo_readmes",
+      "title": "jerryj6/book-ramsey-schur README",
+      "url": "https://github.com/jerryj6/book-ramsey-schur",
+      "date": null,
+      "date_type": "current README (undated; check commit history)",
+      "snippet": "For generalized Schur numbers `S(3;s,t,u)` \u2014 the least N such that every",
+      "matched": [
+        "term:generalized Schur numbers"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": "RELATED_BUT_DIFFERENT",
+      "relation_rationale": "Human-confirmed neighbouring work: Ahmed-Schaal families (4,4),(4,5),(4,6),(5,5); does not claim (4,8), (5,6), (4,9) or (5,7).",
+      "excluded": ""
+    },
+    {
+      "source": "primary_repo_readmes",
+      "title": "mjbommar/axeyum README",
+      "url": "https://github.com/mjbommar/axeyum",
+      "date": null,
+      "date_type": "current README (undated; check commit history)",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": "RELATED_BUT_DIFFERENT",
+      "relation_rationale": "Human-confirmed neighbouring finite Schur values (2026-08-14 commit); no infinite families (4,8)/(5,6)/(4,9)/(5,7).",
+      "excluded": ""
+    },
+    {
+      "source": "primary_repo_readmes",
+      "title": "mathdiscoveries/stable-schur README",
+      "url": "https://github.com/mathdiscoveries/stable-schur",
+      "date": null,
+      "date_type": "current README (undated; check commit history)",
+      "snippet": "- **Aaron Robertson and Daniel Schaal**, *Off-diagonal generalized Schur numbers*, Advances in Applied Mathematics 26 (2001), no. 3, 252\u2013257, `doi:10.1006/aama.2000.0718` (2-colour threshold $S(2; s, t) = st - t - 1$; paywalled full text unavailable, theorem quoted via Song\u2013Mao 2026 and Myers 2015). | - **Tanbir Ahmed and Daniel J. Schaal**, *On generalized Schur numbers*, Experimental Mathematics",
+      "matched": [
+        "term:generalized Schur numbers"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": "RELATED_BUT_DIFFERENT",
+      "relation_rationale": "Human-confirmed neighbouring family S(3;4,7,u)=20u-1, provisional; does not claim the four families here.",
+      "excluded": ""
+    }
+  ],
+  "not_checked": [
+    "private repositories and off-index work (chats, posts, blogs)",
+    "whether neighbouring or general results imply this value (human judgement)",
+    "proof correctness beyond any checker rerun reported above",
+    "GitHub code search (requires authentication) unless listed as run",
+    "commit diffs (commit search covers messages only)",
+    "github_code: not_run requires authentication; not run in this mode"
+  ],
+  "safe_wording": [
+    "Say: no prior claim was found in the sources searched; priority remains uncertain. Do not say first, novel, or new.",
+    "Scope caveat that must travel with the claim: four families only; the general Ahmed-Schaal conjecture is not proved",
+    "Scope caveat that must travel with the claim: priority uncertain; do not say first",
+    "Not checked: private repositories and off-index work (chats, posts, blogs); whether neighbouring or general results imply this value (human judgement); proof correctness beyond any checker rerun reported above; GitHub code search (requires authentication) unless listed as run; commit diffs (commit search covers messages only); github_code: not_run requires authentication; not run in this mode"
+  ],
+  "warning": "Receipts are a snapshot. Re-run the gate the same day before any public claim."
+}

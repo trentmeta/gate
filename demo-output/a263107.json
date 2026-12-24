@@ -1,0 +1,1422 @@
+{
+  "tool": "gate",
+  "version": "0.1.0",
+  "searched_at_utc": "2026-12-24T21:19:47.155526+00:00",
+  "claim": {
+    "id": "demo-a263107",
+    "title": "OEIS A263107 zero at n = 4451211",
+    "statement": "a(4451211) = 0 for OEIS A263107, refuting Sun's conjecture that a(n) > 0 for all n > 0",
+    "claim_date": "2026-12-16",
+    "identifiers": [
+      "A263107"
+    ],
+    "values": [
+      "4451211",
+      "17229858",
+      "47405314"
+    ],
+    "terms": [
+      "A263107 counterexample"
+    ],
+    "synonyms": [
+      "Sun conjecture pi-additive"
+    ],
+    "own_repos": [
+      "trentmeta/a263107-counterexample"
+    ],
+    "primary_repos": [
+      "EgorcaA/sun-conjectures-counterexamples"
+    ],
+    "headline": "",
+    "source_repo": "",
+    "headline_confirmed_overstated": false,
+    "checker": {
+      "alignment_attested": false,
+      "command": [
+        "python3",
+        "-c",
+        "print('a(4451211)=0')"
+      ],
+      "expected_substrings": [
+        "a(4451211)=0"
+      ],
+      "timeout_seconds": 30
+    },
+    "classifications": [
+      {
+        "match_url_contains": "EgorcaA/sun-conjectures-counterexamples",
+        "rationale": "Human-confirmed from the repo README: same A263107 zero 4451211 (plus 17229858, 47405314 and more), repo created 2026-07-27, months before the 2026-12-16 claim.",
+        "relation": "EXACT_PRIOR"
+      }
+    ],
+    "queries": {},
+    "scope_caveats": [
+      "independent reproduction only; priority is not the claimant's"
+    ]
+  },
+  "axes": {
+    "prior_art": {
+      "axis": "PRIOR_CLAIM_FOUND",
+      "detail": "human-confirmed prior claim(s) found; credit them, label yours an independent reproduction at most",
+      "prior_hits": [
+        "https://github.com/EgorcaA/sun-conjectures-counterexamples",
+        "https://github.com/EgorcaA/sun-conjectures-counterexamples"
+      ]
+    },
+    "checker": {
+      "command": [
+        "python3",
+        "-c",
+        "print('a(4451211)=0')"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.03,
+      "stdout_sha256": "a0de1f4f44896c3ef519197e0e7a664f82a75446c49fac03feaac7bb2ba0d88f",
+      "output_tail": "a(4451211)=0\n",
+      "expected_substrings": [
+        "a(4451211)=0"
+      ],
+      "missing_expected": [],
+      "alignment_attested": false,
+      "axis": "CHECKER_PASSED_BUT_ALIGNMENT_UNCONFIRMED",
+      "detail": "exit 0, expected output present; whether it checks exactly this statement is not human-confirmed"
+    },
+    "headline": {
+      "axis": "HEADLINE_NOT_CHECKED",
+      "detail": "no headline/source repo provided"
+    }
+  },
+  "sources": [
+    {
+      "name": "github_repositories",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "A263107",
+        "\"4451211\" A263107 counterexample",
+        "\"17229858\" A263107 counterexample",
+        "\"47405314\" A263107 counterexample",
+        "A263107 counterexample",
+        "Sun conjecture pi-additive"
+      ],
+      "total_count": 4,
+      "inspected": 2,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": "repository names/descriptions only; README contents not indexed here"
+    },
+    {
+      "name": "github_commits",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "A263107",
+        "\"4451211\"",
+        "\"17229858\"",
+        "\"47405314\"",
+        "A263107 counterexample"
+      ],
+      "total_count": 61,
+      "inspected": 56,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": "commit messages only; commit diffs are NOT searched by this API"
+    },
+    {
+      "name": "github_code",
+      "required": false,
+      "status": "not_run",
+      "queries": [],
+      "total_count": null,
+      "inspected": 0,
+      "incomplete": false,
+      "http_status": null,
+      "auth_mode": "none",
+      "error": "",
+      "note": "requires authentication; not run in this mode"
+    },
+    {
+      "name": "gitlab_projects",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "A263107",
+        "A263107 counterexample"
+      ],
+      "total_count": null,
+      "inspected": 0,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": "gitlab.com only; other GitLab instances not searched"
+    },
+    {
+      "name": "oeis",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "id:A263107",
+        "4451211",
+        "17229858"
+      ],
+      "total_count": null,
+      "inspected": 1,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": "OEIS can be stale; absence here is not evidence a value is open"
+    },
+    {
+      "name": "arxiv",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "A263107 counterexample",
+        "A263107"
+      ],
+      "total_count": null,
+      "inspected": 0,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": "title/abstract/metadata search, not full text"
+    },
+    {
+      "name": "zenodo",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "A263107",
+        "A263107 counterexample"
+      ],
+      "total_count": null,
+      "inspected": 10,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": ""
+    },
+    {
+      "name": "crossref",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "A263107 counterexample",
+        "A263107"
+      ],
+      "total_count": null,
+      "inspected": 10,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": "published-paper metadata; relevance ranking is loose, hits are candidates"
+    },
+    {
+      "name": "primary_repo_readmes",
+      "required": true,
+      "status": "ok",
+      "queries": [
+        "EgorcaA/sun-conjectures-counterexamples"
+      ],
+      "total_count": null,
+      "inspected": 1,
+      "incomplete": false,
+      "http_status": 200,
+      "auth_mode": "none",
+      "error": "",
+      "note": ""
+    }
+  ],
+  "hits": [
+    {
+      "source": "github_repositories",
+      "title": "trentmeta/a263107-counterexample",
+      "url": "https://github.com/trentmeta/a263107-counterexample",
+      "date": "2026-12-16T12:59:15Z",
+      "date_type": "repository created",
+      "snippet": "",
+      "matched": [
+        "identifier:A263107"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_repositories",
+      "title": "EgorcaA/sun-conjectures-counterexamples",
+      "url": "https://github.com/EgorcaA/sun-conjectures-counterexamples",
+      "date": "2026-07-27T06:03:03Z",
+      "date_type": "repository created",
+      "snippet": "Counterexamples to three 2015 conjectures   of Zhi-Wei Sun on representations involving the prime-counting function   (OEIS A263107, A263020, A262995)",
+      "matched": [
+        "identifier:A263107"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": "EXACT_PRIOR",
+      "relation_rationale": "Human-confirmed from the repo README: same A263107 zero 4451211 (plus 17229858, 47405314 and more), repo created 2026-07-27, months before the 2026-12-16 claim.",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "trentmeta/a263107-counterexample: A263107 counterexample a(4451211)=0 with verifier",
+      "url": "https://github.com/trentmeta/a263107-counterexample/commit/cc91b143c00756b7b2e901e6bd15b3a29e35c22a",
+      "date": "2026-12-16T07:00:18.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "A263107 counterexample a(4451211)=0 with verifier",
+      "matched": [
+        "identifier:A263107",
+        "value:4451211",
+        "term:A263107 counterexample"
+      ],
+      "suggested_relation": "OWN_WORK",
+      "relation": "OWN_WORK",
+      "relation_rationale": "",
+      "excluded": "claimant's own repository (listed, not counted)"
+    },
+    {
+      "source": "github_commits",
+      "title": "elinalise-dragonroad/open-math-agents: oeis-a263107 (#37845)",
+      "url": "https://github.com/elinalise-dragonroad/open-math-agents/commit/2199df6263be7cfdf85125052288ebb073e1f4da",
+      "date": "2026-11-28T20:28:11.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "oeis-a263107 (#37845)",
+      "matched": [
+        "identifier:A263107"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "benjaminsenk/conjectures: Add chapter 10: A263020, A263107, A263100 (iii) are false",
+      "url": "https://github.com/benjaminsenk/conjectures/commit/dc1ed1f48a1aac308740f546acea73b23c792661",
+      "date": "2026-12-11T00:44:15.000+01:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add chapter 10: A263020, A263107, A263100 (iii) are false\n\nSums of two prime counts of quadratic values:\n- A263020 fails at n = 2933100 (and 127857339);\n- A263107 fails at n = 4451211 (and 4 more below 1e9);\n- A263100 (iii) fails at n = 4758912 (and 3 more below 1e9).\nThe a(n) = 1 lists of A263020/A",
+      "matched": [
+        "identifier:A263107",
+        "value:4451211"
+      ],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "lefttosolve2/open-math-agents: oeis-a263107 (#344530)",
+      "url": "https://github.com/lefttosolve2/open-math-agents/commit/5587edf9b065b89992952997f7af3c865a2bea43",
+      "date": "2026-12-23T19:39:54.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "oeis-a263107 (#344530)",
+      "matched": [
+        "identifier:A263107"
+      ],
+      "suggested_relation": "LATER_THAN_CLAIM",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "lefttosolve2/open-math-agents: oeis-a263107 (#340648)",
+      "url": "https://github.com/lefttosolve2/open-math-agents/commit/09cf7d8c3818fb23f73666b1f227a65e9a6e6aa2",
+      "date": "2026-12-23T09:45:25.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "oeis-a263107 (#340648)",
+      "matched": [
+        "identifier:A263107"
+      ],
+      "suggested_relation": "LATER_THAN_CLAIM",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "lefttosolve2/open-math-agents: proof: oeis-a263107",
+      "url": "https://github.com/lefttosolve2/open-math-agents/commit/d1a8a26064ccd47d94aa84918d6ad0be7fc848db",
+      "date": "2026-12-23T09:13:28.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "proof: oeis-a263107",
+      "matched": [
+        "identifier:A263107"
+      ],
+      "suggested_relation": "LATER_THAN_CLAIM",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "elinalise-dragonroad/open-math-agents: proof: oeis-a263107",
+      "url": "https://github.com/elinalise-dragonroad/open-math-agents/commit/e9821b1b4d6bba8e03c27afbdbefe1a07466f076",
+      "date": "2026-11-28T19:10:03.000+01:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "proof: oeis-a263107\n\nCo-Authored-By: Claude Mythos 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Mkuu33TMqp2FCmS1XgjKCy",
+      "matched": [
+        "identifier:A263107"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "lefttosolve2/open-math-agents: oeis-a263107 (#125363)",
+      "url": "https://github.com/lefttosolve2/open-math-agents/commit/0c6ae263281aac9f7eb025aa2b3bcdcf0e6ef289",
+      "date": "2026-12-02T02:17:25.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "oeis-a263107 (#125363)",
+      "matched": [
+        "identifier:A263107"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "lefttosolve2/open-math-agents: proof: oeis-a263107",
+      "url": "https://github.com/lefttosolve2/open-math-agents/commit/7686b5c90d061ae3a5a66d5a5d98954e1def30ff",
+      "date": "2026-11-29T15:39:15.000-08:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "proof: oeis-a263107",
+      "matched": [
+        "identifier:A263107"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "lefttosolve2/open-math-agents: oeis-a263107 (#37845)",
+      "url": "https://github.com/lefttosolve2/open-math-agents/commit/2199df6263be7cfdf85125052288ebb073e1f4da",
+      "date": "2026-11-28T20:28:11.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "oeis-a263107 (#37845)",
+      "matched": [
+        "identifier:A263107"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "lefttosolve2/open-math-agents: proof: oeis-a263107",
+      "url": "https://github.com/lefttosolve2/open-math-agents/commit/ff55be4cd7f8c09b3ca5797c843246153ab5f7d4",
+      "date": "2026-12-23T14:25:14.000-05:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "proof: oeis-a263107\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+      "matched": [
+        "identifier:A263107"
+      ],
+      "suggested_relation": "LATER_THAN_CLAIM",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "lefttosolve2/open-math-agents: proof: oeis-a263107",
+      "url": "https://github.com/lefttosolve2/open-math-agents/commit/e9821b1b4d6bba8e03c27afbdbefe1a07466f076",
+      "date": "2026-11-28T19:10:03.000+01:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "proof: oeis-a263107\n\nCo-Authored-By: Claude Mythos 5.2 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Mkuu33TMqp2FCmS1XgjKCy",
+      "matched": [
+        "identifier:A263107"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "rajveersinh-is-dev/ProofGen: WOWII Conjecture 137 proved unconditionally; OEIS A263020/A263107 refuted",
+      "url": "https://github.com/rajveersinh-is-dev/ProofGen/commit/087dca626978f279d2b26f50ddc268da821aedc4",
+      "date": "2026-12-22T21:52:36.000+05:30",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "WOWII Conjecture 137 proved unconditionally; OEIS A263020/A263107 refuted\n\nConjecture 137 (Written on the Wall II): for every connected simple graph G on\nn >= 2 vertices, path(G) >= 4 / pathCoverNumber(G-complement), where path(G) is\nthe number of vertices of a largest induced path. Upstream (formal",
+      "matched": [
+        "identifier:A263107"
+      ],
+      "suggested_relation": "LATER_THAN_CLAIM",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "H-Central/YoutubeDownloaderPython: better choice",
+      "url": "https://github.com/H-Central/YoutubeDownloaderPython/commit/44512119684338d4b9a0c34810b2d73298b20c3a",
+      "date": "2023-03-07T17:56:54.000+01:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "better choice",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "ssbattousai/SVM: 2016-03-04 14:45:14.58",
+      "url": "https://github.com/ssbattousai/SVM/commit/445121164d6ad83d98fc90d3047bed87eb2fa8e0",
+      "date": "2016-03-04T14:45:15.000-05:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "2016-03-04 14:45:14.58",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "zgmund/zgmund.github.io: track mailto click event (#4)",
+      "url": "https://github.com/zgmund/zgmund.github.io/commit/4451211bbe387b480ea92299aa1aed5b166ce6fe",
+      "date": "2020-12-07T16:54:37.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "track mailto click event (#4)",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "lexifina/turkey-law: Yaz\u0131l\u0131 soru \u00f6nergesi 7/44754 (28. D\u00f6nem, Bar\u0131\u015f BEKTA\u015e): \u00c7umra Apa Baraj\u0131'ndan Konya Ovas\u0131'na su ta\u015f\u0131yan sulama kanallar\u0131",
+      "url": "https://github.com/lexifina/turkey-law/commit/44512118db39bd6016068762bc823c858e5714aa",
+      "date": "2026-05-15T12:00:00.000+03:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Yaz\u0131l\u0131 soru \u00f6nergesi 7/44754 (28. D\u00f6nem, Bar\u0131\u015f BEKTA\u015e): \u00c7umra Apa Baraj\u0131'ndan Konya Ovas\u0131'na su ta\u015f\u0131yan sulama kanallar\u0131n\u0131n yenilenmesi talebine ili\u015fkin\n\nWritten question as listed by TBMM: number, date, MP, summary and status; the question text and the answers are in the official record.\n\nKind: met",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "AhshanulHoque93/Vehicle-Management-System: Initial commit",
+      "url": "https://github.com/AhshanulHoque93/Vehicle-Management-System/commit/4451211060f6ad728b25fa509d067bce986e0a93",
+      "date": "2025-09-02T15:17:10.000+06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Initial commit",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "Hollypie/wdd330-sleepoutside: finish productSearch",
+      "url": "https://github.com/Hollypie/wdd330-sleepoutside/commit/44512116338a4913623b655b10f9239c376637e6",
+      "date": "2025-07-20T11:03:17.000+08:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "finish productSearch",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "aaa7654321/test_actions: Sat Nov 14 16:53:06 UTC 2026",
+      "url": "https://github.com/aaa7654321/test_actions/commit/4451211cb32fa6ba8895e5b767310aae1047fb84",
+      "date": "2026-11-14T16:53:06.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Sat Nov 14 16:53:06 UTC 2026",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "eliezaylaa/360framework: docs: add submission/2a_personas.pdf",
+      "url": "https://github.com/eliezaylaa/360framework/commit/4451211ec794c83fb9dff08088caa51b74fa97d8",
+      "date": "2026-11-04T11:18:48.000+01:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "docs: add submission/2a_personas.pdf",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "somechris/github-stats-canvas: Add work item #10",
+      "url": "https://github.com/somechris/github-stats-canvas/commit/44512111f952c708240d12b44a0ee78740027f7a",
+      "date": "2018-03-01T11:10:00.000+01:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Add work item #10",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "ryan-p-randall/ryan-p-randall.github.io: Switch timezone to Boise",
+      "url": "https://github.com/ryan-p-randall/ryan-p-randall.github.io/commit/4451211badbf6aeae9b3cef6db6296a889a405ef",
+      "date": "2015-10-06T23:48:27.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Switch timezone to Boise",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "DragonCat4012/DragonCat4012: Update github-metrics.svg - [Skip GitHub Action]",
+      "url": "https://github.com/DragonCat4012/DragonCat4012/commit/445121128740084d8f6059cd2efbb2a5b11af4a1",
+      "date": "2023-10-10T14:51:03.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Update github-metrics.svg - [Skip GitHub Action]",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "clayne/GTS_Plugin: Fixes",
+      "url": "https://github.com/clayne/GTS_Plugin/commit/445121186a921da46e4179bfdd173ebbc85159ce",
+      "date": "2023-02-04T10:48:30.000+03:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Fixes",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "ManuSquall/visualstudio-docs.fr-fr: commit translated contents",
+      "url": "https://github.com/ManuSquall/visualstudio-docs.fr-fr/commit/4451211f84fd5276030899b902adc937119abbed",
+      "date": "2019-01-31T03:54:29.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "commit translated contents",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "suddenabnormalsecrets/paco: Merge pull request #1390 from zingbretsen/develop",
+      "url": "https://github.com/suddenabnormalsecrets/paco/commit/44512111a499bd19dcd7f2959f628a77ddd3956d",
+      "date": "2016-03-02T11:36:18.000-08:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Merge pull request #1390 from zingbretsen/develop\n\nFixes typo in help file: dat handling policy -> data handling policy",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "jadk97/LightBnB: first commit",
+      "url": "https://github.com/jadk97/LightBnB/commit/4451211c66ab36f18edc7ba1675119cbe9c7e396",
+      "date": "2019-10-15T19:37:00.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "first commit",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "SAMBHAV1997/Competitive-Programming: Delete Advance Recursivion directory",
+      "url": "https://github.com/SAMBHAV1997/Competitive-Programming/commit/4451211d33ac9d0a9b9fdab20b35a611a3413659",
+      "date": "2022-01-27T11:58:59.000+05:30",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Delete Advance Recursivion directory",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "lepinkainen/lepinkainen: Update github-metrics.svg - [Skip GitHub Action]",
+      "url": "https://github.com/lepinkainen/lepinkainen/commit/445121145321d0579ba96292e33b3ab11fed0b72",
+      "date": "2022-05-23T12:32:42.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Update github-metrics.svg - [Skip GitHub Action]",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "quanhieu/alive_up: \ud83d\udfe9 otakusan is up (200 in 12894 ms) [skip ci] [upptime]",
+      "url": "https://github.com/quanhieu/alive_up/commit/4451211c37001e90e360d8b8a5095aa56c0beef9",
+      "date": "2023-10-23T23:12:30.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "\ud83d\udfe9 otakusan is up (200 in 12894 ms) [skip ci] [upptime]",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "likedentalclinics/CheckinoutFI: Update CheckinoutFI.html",
+      "url": "https://github.com/likedentalclinics/CheckinoutFI/commit/445121174f428cbc0112674ebfae9e274303a78b",
+      "date": "2025-09-22T23:04:44.000+07:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Update CheckinoutFI.html",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "CComitt/Commits: c 53414",
+      "url": "https://github.com/CComitt/Commits/commit/4451211d59f7cc29fb3ee79dc3a94169988a9015",
+      "date": "2026-06-02T06:06:56.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "c 53414",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "pdnm20091998/Project-Defi: Hoang login redux saga",
+      "url": "https://github.com/pdnm20091998/Project-Defi/commit/4451211cc9753feec92eaabeca1b470e544f1060",
+      "date": "2021-10-11T07:41:56.000+07:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Hoang login redux saga",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "im2b1p2bbxj/wkzux: 2026\u79d2\u61c2\u7d22\u5f15\uff1a\u5feb\u76c8ll\u5b98\u65b9\u5e73\u53f0-\u51e4\u51f0\u5feb\u62a5",
+      "url": "https://github.com/im2b1p2bbxj/wkzux/commit/4451211f4103bd51b9e67b80e583980d808733fd",
+      "date": "2026-10-05T16:23:03.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "2026\u79d2\u61c2\u7d22\u5f15\uff1a\u5feb\u76c8ll\u5b98\u65b9\u5e73\u53f0-\u51e4\u51f0\u5feb\u62a5\n\n\u5feb\u76c8ll\u5b98\u65b9\u5e73\u53f0-\u2705\ufe0f\u4fe1\u8a89\u5e73\u53f0\uff1a\u3010\u2014\u7f51\uff1a1\ud835\udfcf1R\u035fY\u035f.\ud835\uddd6\ud835\uddd6\u2014\u3011 \u2705\ufe0f\u5b98\u7f51:\u3010\u2014\u7f51\uff1aR\u035fY\u035f966.\ud835\udc15\ud835\udc08\ud835\udc0f\u2014\u3011\u2705\ufe0f \u5feb\u76c8ll\u5b98\u65b9\u5e73\u53f0\u2705\ufe0f\u4fe1\u8a89\u5e73\u53f0\uff1a\u3010\u2014\u7f51\uff1a678R\u035fY\u035f.\ud835\udc15\ud835\udc08\ud835\udc0f\u2014\u3011\u2705\ufe0f\u5b98\u7f51\uff1a\u3010\u2014\u7f51\uff1a555R\u035fY\u035f.\ud835\uddd6\ud835\uddd6\u2014\u3011\u2705\ufe0f\u7f51\u5740\u590d\u5236\u6d4f\u89c8\u5668\u6253\u5f00\uff0c\u70b9\u5e73\u53f0\u9996\u9875\u5fae\u804a\u597d\u53cb    \u8001\u5e08\u4e00\u5bf9\u4e00\u4e3a\u60a8\u670d\u52a1\uff01\u2705\ufe0f\u2705\ufe0f\u2705\ufe0f  \u3010\u65b0\u5ba2\u4e13\u5c5e \u5b58\u6b3e3\u9001\u3011\u3010\u9996\u5b58\u8fd4\u522950%\u3011\u3010\u9996\u5b58\u6700\u9ad8\u53ef\u98868888\u3011\u3010\u4e8c\u5b58\u6700\u9ad8\u518d\u900116888\u3011\u3010\u5b58\u6b3e\u8d60\u90013%\u3011 \u3010\u6bcf\u5468\u516d\u5145\u503c\u6700\u9ad8\u8fd4\u522915%\u3011\u3010\u4ee3\u7406\u8fd4\u4f63\u6700\u9ad855%\u3011 \u2705\ufe0f\u2705\ufe0f\u2705\ufe0f\n\ud83d\udcb5\u9996\u5b58\u5373\u9001\uff01\u5168\u7f51\u6700\u9ad8\u8d54\u7387\uff01\n<strong><h1> \ud83d\udc49\ud83d\udc49   htt",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "google/paco: Merge pull request #1390 from zingbretsen/develop",
+      "url": "https://github.com/google/paco/commit/44512111a499bd19dcd7f2959f628a77ddd3956d",
+      "date": "2016-03-02T11:36:18.000-08:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Merge pull request #1390 from zingbretsen/develop\n\nFixes typo in help file: dat handling policy -> data handling policy",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "hungtugialong/lavapoint: \ud83d\udee0\ufe0f Fix NEAR network",
+      "url": "https://github.com/hungtugialong/lavapoint/commit/4451211eca68c54795f7110dd8884d5bf9dab156",
+      "date": "2024-09-23T18:50:26.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "\ud83d\udee0\ufe0f Fix NEAR network",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "welshhamma/xabq: 2026\u79d1\u666e\u56fe\u89e3\uff1a\u600e\u4e48\u6837\u5356\u5f69\u7968\u662f\u6b63\u89c4\u7684-\u51e4\u51f0\u7a0e\u52a1",
+      "url": "https://github.com/welshhamma/xabq/commit/445121185806c0c743a3e75f294391c561fb595c",
+      "date": "2026-09-18T17:27:14.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "2026\u79d1\u666e\u56fe\u89e3\uff1a\u600e\u4e48\u6837\u5356\u5f69\u7968\u662f\u6b63\u89c4\u7684-\u51e4\u51f0\u7a0e\u52a1\n\n\u600e\u4e48\u6837\u5356\u5f69\u7968\u662f\u6b63\u89c4\u7684\u2705 \u4fe1\u8a89\u5e73\u53f0\ud83d\udc49\uff13\uff16\uff16\uff22\uff26\uff0e\uff23\uff23  \u2705\u600e\u4e48\u6837\u5356\u5f69\u7968\u662f\u6b63\u89c4\u7684\u2705 \u5b98\u7f51\ud83d\udc49\uff13\uff17\uff22\uff26\uff0e\uff23\uff23 \u2705\u600e\u4e48\u6837\u5356\u5f69\u7968\u662f\u6b63\u89c4\u7684\u2705 \u5b98\u7f51\ud83d\udc49\uff13\uff16\uff16\uff22\uff26\uff0e\uff23\uff23\u2705\u7f51\u5740\u590d\u5236\u6d4f\u89c8\u5668\u6253\u5f00\uff0c\u70b9\u5e73\u53f0\u9996\u9875\u3010\u5fae\u804a\u597d\u53cb\u3011\u8001\u5e08\u4f1a\u4e00\u5bf9\u4e00\u4e3a\u60a8\u670d\u52a1\uff01\u2705\ufe0f\u7f51\u5740\u590d\u5236\u6d4f\u89c8\u5668\u6253\u5f00\uff0c\u70b9\u5e73\u53f0\u9996\u9875\u5fae\u804a\u597d\u53cb \u8001\u5e08\u4f1a\u4e00\u5bf9\u4e00\u4e3a\u60a8\u670d\u52a1\uff01\u2705\ufe0f\u2705\ufe0f\u2705\ufe0f \u3010\u65b0\u5ba2\u4e13\u5c5e \u5b58\u6b3e3\u9001\u3011 \u3010\u9996\u5b58\u6700\u9ad8\u53ef\u988618813\u3011 \u3010\u4e8c\u5b58\u6700\u9ad8\u518d\u900116888\u3011 \u3010\u5b58\u6b3e\u7b14\u7b14\u8d60\u90013%\u3011 \u3010\u6bcf\u5468\u516d\u5145\u503c\u6700\u9ad8\u8fd4\u522915%\u3011 \u3010\u4ee3\u7406\u8fd4\u4f63\u6700\u9ad855%\u62bd\u6210\u65e0\u4e0a\u9650\u3011 \u6765\u5fc5\u53d1\u4e00\u5b9a\u53d1\ud83d\udd25\ud83d\udd25\ud83d\udd25\ud83d\udd25\ud83d\udd25\ud83d\udd25\n\n### \u600e\u4e48\u6837\u5356\u5f69\u7968\u662f\u6b63\u89c4\u7684\u2705\ufe0f\uff1a\ud83d\udc49\ud83d\udc49 WWW.37BF.",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "charlywyss-beep/Portfolio-Manager: fix(dividends): add single-column mobile swipe logic to Bank-Ertr\u00e4ge and streamline tab buttons (v3.14.172)",
+      "url": "https://github.com/charlywyss-beep/Portfolio-Manager/commit/4451211d1e863893b6719d3ada3fbcc1c09a4acb",
+      "date": "2026-10-18T15:37:18.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "fix(dividends): add single-column mobile swipe logic to Bank-Ertr\u00e4ge and streamline tab buttons (v3.14.172)",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "Aman-Amarjit/youtube-bot: bot: quota +1 [minecraft]",
+      "url": "https://github.com/Aman-Amarjit/youtube-bot/commit/4451211e64aa5b2a80548502cc43096645346ac9",
+      "date": "2026-07-13T03:24:22.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "bot: quota +1 [minecraft]",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "abkfenris/cmp-outages: Latest data: Thu Dec 28 21:16:14 UTC 2023",
+      "url": "https://github.com/abkfenris/cmp-outages/commit/445121105bbe2010465b4e8347e5352cb49b9161",
+      "date": "2023-12-28T21:16:14.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Latest data: Thu Dec 28 21:16:14 UTC 2023",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "bittumon/iveco: Update HTML file 2025-11-20 14:58:50",
+      "url": "https://github.com/bittumon/iveco/commit/445121162c52d6c26c5fa8dbc586268004dd17d2",
+      "date": "2025-11-20T15:00:06.000+01:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Update HTML file 2025-11-20 14:58:50",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "lesomnus/payday: Merge branch 'auth/signin-facts' into cli/time-zone",
+      "url": "https://github.com/lesomnus/payday/commit/4451211ea4639e5814822ee05fd18ad19e89d776",
+      "date": "2026-11-21T17:59:55.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Merge branch 'auth/signin-facts' into cli/time-zone",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "vladmswe/LemmaYard: Merge design v2 phase 2A (product pages) into integration",
+      "url": "https://github.com/vladmswe/LemmaYard/commit/445121176bf34c477f4525cb7ec2f2b00b239b51",
+      "date": "2026-10-18T11:02:25.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Merge design v2 phase 2A (product pages) into integration\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "saeedhei/project-gallus-garten-backend: Merge pull request #14 from KeyError34/feature/envFix",
+      "url": "https://github.com/saeedhei/project-gallus-garten-backend/commit/44512117ed949ffe54756ec9404df887d3d1f448",
+      "date": "2025-05-06T23:41:22.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Merge pull request #14 from KeyError34/feature/envFix\n\nin prod added sendgrid, fixed env",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "taanmaster/web-valle: DIF. Perfil de Pacientes vinculado a Ciudadanos y Doctores.",
+      "url": "https://github.com/taanmaster/web-valle/commit/4451211a368c4bd30aa4e9780502a5b99c7f14f2",
+      "date": "2025-07-04T12:11:43.000-06:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "DIF. Perfil de Pacientes vinculado a Ciudadanos y Doctores.",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "maximjsx/lol: lol 4451211",
+      "url": "https://github.com/maximjsx/lol/commit/97fe84783e96e22c44fd0c23f115c124847efc2d",
+      "date": "2026-09-16T12:00:00.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "lol 4451211",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "mkr-infinity/most-commited: \ud83c\udfb2 commit #4451211: adjust",
+      "url": "https://github.com/mkr-infinity/most-commited/commit/353bc230dd7f459770430689e503ec8bbcc0c1fb",
+      "date": "2026-06-19T21:42:41.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "\ud83c\udfb2 commit #4451211: adjust",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "mkr-infinity/most-commited: \ud83c\udf0b empty commit #4451211: momentum",
+      "url": "https://github.com/mkr-infinity/most-commited/commit/350ffd6aa4d3bb0240d75990bac6ddda7b769d95",
+      "date": "2026-06-20T10:09:36.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "\ud83c\udf0b empty commit #4451211: momentum",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "kabirshah4/git-commit-test-for-fun: commit 4451211",
+      "url": "https://github.com/kabirshah4/git-commit-test-for-fun/commit/6b733e5c9e1ab95c8ca80e0897e6b7f2b9b83fe0",
+      "date": "2020-11-04T00:53:31.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "commit 4451211",
+      "matched": [
+        "value:4451211"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "chikorita157/mastodon-th-sakura: fix: Execute PAM authentication tests on CircleCI (#9029)",
+      "url": "https://github.com/chikorita157/mastodon-th-sakura/commit/17229858c826ad4e8ee1a4992b200922903db107",
+      "date": "2018-10-20T17:28:04.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "fix: Execute PAM authentication tests on CircleCI (#9029)\n\nand use 'if' option of context block",
+      "matched": [
+        "value:17229858"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "Oreldm/signature: signature 2026-07-08 #60",
+      "url": "https://github.com/Oreldm/signature/commit/1722985840d9fa2602b2f7cbfe6513f5e94bfdc3",
+      "date": "2026-07-08T09:00:59.000Z",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "signature 2026-07-08 #60",
+      "matched": [
+        "value:17229858"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "carlosdgerez/mastodon: fix: Execute PAM authentication tests on CircleCI (#9029)",
+      "url": "https://github.com/carlosdgerez/mastodon/commit/17229858c826ad4e8ee1a4992b200922903db107",
+      "date": "2018-10-20T17:28:04.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "fix: Execute PAM authentication tests on CircleCI (#9029)\n\nand use 'if' option of context block",
+      "matched": [
+        "value:17229858"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "dissident5678/nutshell: fix: Execute PAM authentication tests on CircleCI (#9029)",
+      "url": "https://github.com/dissident5678/nutshell/commit/17229858c826ad4e8ee1a4992b200922903db107",
+      "date": "2018-10-20T17:28:04.000+02:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "fix: Execute PAM authentication tests on CircleCI (#9029)\n\nand use 'if' option of context block",
+      "matched": [
+        "value:17229858"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "Anmolsri07/mini-project: Merge pull request #2 from omprakash-singh/main",
+      "url": "https://github.com/Anmolsri07/mini-project/commit/4740531426fc7a2c508a4e18e7b9fe9367290132",
+      "date": "2022-07-05T13:46:02.000+05:30",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Merge pull request #2 from omprakash-singh/main\n\ntest",
+      "matched": [
+        "value:47405314"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "github_commits",
+      "title": "nanica-shimokita/vol10_auction_01: Update hint site via GAS",
+      "url": "https://github.com/nanica-shimokita/vol10_auction_01/commit/474053147c4de0d3e27e344a08f80de4f762e8f4",
+      "date": "2025-11-23T15:23:32.000+09:00",
+      "date_type": "commit committer date (forgeable; push date not exposed)",
+      "snippet": "Update hint site via GAS",
+      "matched": [
+        "value:47405314"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "oeis",
+      "title": "A263107: Number of ordered pairs (k, m) with k > 0 and m > 0 such that n = pi(k^2/2) + pi(3*m^2/2), where pi(x) denotes the number of primes not exce",
+      "url": "https://oeis.org/A263107",
+      "date": "2015-10-09T17:52:21-04:00",
+      "date_type": "OEIS entry created",
+      "snippet": "Number of ordered pairs (k, m) with k > 0 and m > 0 such that n = pi(k^2/2) + pi(3*m^2/2), where pi(x) denotes the number of primes not exceeding x. Conjecture: a(n) > 0 for all n > 0. We have verified this for n up to 3*10^5. It seems that a(n) = 1 only for n = 1, 2, 3, 6, 19, 22, 48, 60, 396, 1076, 3033, 3889, 4741, 6804, 7919, 9604, 16938, 19169, 32533, 59903, 100407.",
+      "matched": [
+        "identifier:A263107"
+      ],
+      "suggested_relation": "RELATED_BUT_DIFFERENT",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "A 48-vertex cubic counterexample to independent domination versus minimum maximal matching",
+      "url": "https://zenodo.org/records/22083656",
+      "date": "2026-08-24",
+      "date_type": "Zenodo publication date",
+      "snippet": "Anonymous, unrefereed, certificate-backed candidate presenting one explicit connected cubic graph on 48 vertices with minimum maximal matching number 15 and independent domination number 16. This lowers the known candidate-order upper bound to 48; it does not establish global minimality, uniqueness,",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "The bordered Jacobian of binary-form multiplication: an integral foundation for the degree-difference principle",
+      "url": "https://zenodo.org/records/21855302",
+      "date": "2026-08-08",
+      "date_type": "Zenodo publication date",
+      "snippet": "  Status: unrefereed candidate.  Candidate manuscript and exact evidence package for an integral bordered-Jacobian identity for binary-form multiplication. Producer-side replay passes, including negative controls; the all-degree result rests on the manuscript proof. Independent reproduction, complet",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "Consequences of the Three-Dimensional Jacobian Counterexample for Seven Neighbouring Conjectures: Implications with Their Indices and Exactly Checked Witnesses",
+      "url": "https://zenodo.org/records/24382142",
+      "date": "2026-11-19",
+      "date_type": "Zenodo publication date",
+      "snippet": " Alp\u00f6ge's explicit Keller map on C^3, with a three-point fibre, refutes the Jacobian conjecture in every dimension N &gt;= 3. Seven neighbouring conjectures are tied to it by published implications whose dimension indices decide what the map refutes. We record each implication with its theorem and i",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "Opnorm",
+      "url": "https://zenodo.org/records/59966",
+      "date": "2016-08-10",
+      "date_type": "Zenodo publication date",
+      "snippet": " Calculate the (p, q)-operator norm of real matrices using the algorithm of S.W. Drury. ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "The Three-Dimensional Counterexample to the Jacobian Conjecture: Exact Validation, a Proved Seed-Family Constructor, the Discriminant Wall of Non-Properness, an",
+      "url": "https://zenodo.org/records/24358311",
+      "date": "2026-11-19",
+      "date_type": "Zenodo publication date",
+      "snippet": " On 2026-07-20, Levent Alp\u00f6ge announced (crediting the language model Claude Fable 5) a polynomial map F from C^3 to C^3 with constant Jacobian determinant -2 and a repeated value, refuting the Jacobian conjecture for every N \u2265 3. The fiber over the announced target consists of exactly the three ann",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "A degree-11,659 counterexample to Smale's mean value conjecture",
+      "url": "https://zenodo.org/records/24512560",
+      "date": "2026-11-25",
+      "date_type": "Zenodo publication date",
+      "snippet": " This preprint gives an explicit normalized complex polynomial f of degree 11,659. For M(f), the minimum of |f(w)/w| over the critical points w of f, the certified bounds are 1.000004938005255 &le; M(f) &le; 1.000004938005256. The minimum is attained at exactly one conjugate pair. Compared with the ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "Planar Keller Maps after the Counterexample: Weight-Class Exclusions, a Chart Atlas, and a Conditional Exclusion of the Degree Pair (72,108) by Independent Proo",
+      "url": "https://zenodo.org/records/24358296",
+      "date": "2026-11-19",
+      "date_type": "Zenodo publication date",
+      "snippet": " The July 2026 counterexample settled the Jacobian conjecture in every dimension N \u2265 3 and left the planar case JC(2) open. This paper studies the planar case in exact arithmetic. Four exclusion theorems follow from a weight-class calculus: a two-term P = x + a x^u y^v is never a Keller component, n",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "Counterexample Guided Program Repair Using Zero-Shot Learning and MaxSAT-based Fault Localization",
+      "url": "https://zenodo.org/records/14517771",
+      "date": "2024-12-18",
+      "date_type": "Zenodo publication date",
+      "snippet": " # Counterexample Guided Program Repair Using Zero-Shot Learning and MaxSAT-based Fault Localization \n This is the implementation of _Counterexample Guided Program Repair Using Zero-Shot Learning and MaxSAT-based Fault Localization_ [1] accepted at AAAI 2025. \n In this work, we propose a novel appro",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "A Tight Polyhedral Immersion of the Twisted Double Torus",
+      "url": "https://zenodo.org/records/24885811",
+      "date": "2026-12-06",
+      "date_type": "Zenodo publication date",
+      "snippet": " We construct a tight polyhedral immersion of a closed orientable genus-two surface in the twisted&nbsp;image-homotopy class. This gives a counterexample to the nonexistence conjecture restated in &sect;6&nbsp;of Cervone&rsquo;s 2001 paper. The smaller of our two witnesses has 29 vertices and 62 tri",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "zenodo",
+      "title": "A counterexample to the Popa--Schnell global generation conjecture",
+      "url": "https://zenodo.org/records/23334837",
+      "date": "2026-10-13",
+      "date_type": "Zenodo publication date",
+      "snippet": " We provide a counterexample to the Popa--Schnell global generation conjecture. The counterexample consists of a contraction from a smooth projective threefold to a smooth projective surface. ",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "Figure 9: Counterexample tracking.",
+      "url": "https://doi.org/10.7717/peerj-cs.2575/fig-9",
+      "date": null,
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "Counterexample",
+      "url": "https://doi.org/10.1515/counterexample",
+      "date": null,
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "Understanding Poincar\u00e9 theorem with Counterexample",
+      "url": "https://doi.org/10.36227/techrxiv.23902398.v3",
+      "date": "2024-04-02",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "Counterexample of the Riemann Hypothesis",
+      "url": "https://doi.org/10.33774/coe-2022-kxpg8-v8",
+      "date": "2022-02-11",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "Understanding Poincar\u00e9 theorem with Counterexample",
+      "url": "https://doi.org/10.36227/techrxiv.23902398",
+      "date": "2023-11-21",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "Counterexample of the Riemann Hypothesis",
+      "url": "https://doi.org/10.33774/coe-2022-kxpg8-v9",
+      "date": "2022-06-27",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "A Proof of P != NP by Counterexample",
+      "url": "https://doi.org/10.36227/techrxiv.172503959.95749232/v1",
+      "date": "2024-08-30",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "Possible Counterexample of the Riemann Hypothesis",
+      "url": "https://doi.org/10.33774/coe-2022-kxpg8",
+      "date": "2022-01-10",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "Example and Counterexample of Floer homology",
+      "url": "https://doi.org/10.2139/ssrn.5478333",
+      "date": "2025",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "crossref",
+      "title": "Counterexample of the Riemann Hypothesis",
+      "url": "https://doi.org/10.33774/coe-2022-kxpg8-v6",
+      "date": "2022-02-02",
+      "date_type": "published",
+      "snippet": "",
+      "matched": [],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": null,
+      "relation_rationale": "",
+      "excluded": ""
+    },
+    {
+      "source": "primary_repo_readmes",
+      "title": "EgorcaA/sun-conjectures-counterexamples README",
+      "url": "https://github.com/EgorcaA/sun-conjectures-counterexamples",
+      "date": null,
+      "date_type": "current README (undated; check commit history)",
+      "snippet": "| [A263107](https://oeis.org/A263107) | every n>0 equals \u03c0(k\u00b2/2)+\u03c0(3m\u00b2/2) | 3\u00b710\u2075 | **n = 4451211** | | - A263107: 4451211, 17229858, 47405314, 335044761, 818076757 | python3 verifiers/verify_A263107.py   # ~35 s",
+      "matched": [
+        "identifier:A263107",
+        "value:4451211",
+        "value:17229858",
+        "value:47405314"
+      ],
+      "suggested_relation": "UNCERTAIN_NEEDS_HUMAN",
+      "relation": "EXACT_PRIOR",
+      "relation_rationale": "Human-confirmed from the repo README: same A263107 zero 4451211 (plus 17229858, 47405314 and more), repo created 2026-07-27, months before the 2026-12-16 claim.",
+      "excluded": ""
+    }
+  ],
+  "not_checked": [
+    "private repositories and off-index work (chats, posts, blogs)",
+    "whether neighbouring or general results imply this value (human judgement)",
+    "proof correctness beyond any checker rerun reported above",
+    "GitHub code search (requires authentication) unless listed as run",
+    "commit diffs (commit search covers messages only)",
+    "github_code: not_run requires authentication; not run in this mode"
+  ],
+  "safe_wording": [
+    "Say: this was already claimed earlier (see receipts); at most an independent reproduction. Credit the prior claim.",
+    "Say: the checker reran successfully; whether it checks exactly this statement has not been human-confirmed.",
+    "Scope caveat that must travel with the claim: independent reproduction only; priority is not the claimant's",
+    "Not checked: private repositories and off-index work (chats, posts, blogs); whether neighbouring or general results imply this value (human judgement); proof correctness beyond any checker rerun reported above; GitHub code search (requires authentication) unless listed as run; commit diffs (commit search covers messages only); github_code: not_run requires authentication; not run in this mode"
+  ],
+  "warning": "Receipts are a snapshot. Re-run the gate the same day before any public claim."
+}
